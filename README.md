@@ -129,6 +129,7 @@ make -j$(nproc)
 make install
 ```
 然后是gcc，碰到了有关fgets和fgets_unlock的问题，没搞懂也深知自己功底不足，直接给AI，
-以下是报告
-[[gcc-arm-none-eabi-build-guide.md]]
+以下是DeepSeek对话历史+报告
+https://chat.deepseek.com/share/aw97wlsn4qcj5nvf95
+[gcc-arm-none-eabi-build-guide.md](gcc-arm-none-eabi-build-guide.md)
 至此，编译链路全完成。
